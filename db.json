@@ -1,0 +1,116 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "ထမင်းပုံ",
+      "category": "ထမင်း",
+      "price": 1500,
+      "image": "https://images.unsplash.com/photo-1603133872878-684f208fb84b?w=400",
+      "description": "အရသာရှိတဲ့ ထမင်းပုံ"
+    },
+    {
+      "id": 2,
+      "name": "ကြက်သားဟင်း",
+      "category": "ဟင်း",
+      "price": 2500,
+      "image": "https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?w=400",
+      "description": "ကြက်သားဟင်းချက်"
+    },
+    {
+      "id": 3,
+      "name": "ငါးပိစပ်ကြော်",
+      "category": "ဟင်း",
+      "price": 3000,
+      "image": "https://images.unsplash.com/photo-1580959375944-1ab5b7083e94?w=400",
+      "description": "ငါးပိစပ်ကြော်"
+    },
+    {
+      "id": 4,
+      "name": "ပေါင်မုန့်",
+      "category": "အဆာပြေမုန့်",
+      "price": 800,
+      "image": "https://images.unsplash.com/photo-1509440159596-0249088772ff?w=400",
+      "description": "လတ်ဆတ်တဲ့ ပေါင်မုန့်"
+    },
+    {
+      "id": 5,
+      "name": "နို့အေး",
+      "category": "အအေး",
+      "price": 1000,
+      "image": "https://images.unsplash.com/photo-1563636619-e9143da7973b?w=400",
+      "description": "အအေးနို့"
+    },
+    {
+      "id": 6,
+      "name": "ကော်ဖီ",
+      "category": "အအေး",
+      "price": 1200,
+      "image": "https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=400",
+      "description": "ကော်ဖီနို့"
+    },
+    {
+      "id": 7,
+      "name": "ဂျပန်ထမင်း",
+      "category": "ထမင်း",
+      "price": 2000,
+      "image": "https://images.unsplash.com/photo-1617093727343-374698b1b08d?w=400",
+      "description": "ဂျပန်ထမင်း"
+    },
+    {
+      "id": 8,
+      "name": "ဘာဂါ",
+      "category": "အဆာပြေမုန့်",
+      "price": 2500,
+      "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=400",
+      "description": "အမဲသားဘာဂါ"
+    },
+    {
+      "id": 9,
+      "name": "သုံးပွင့် အဝက်",
+      "category": "ဟင်း",
+      "price": 2000,
+      "image": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=400",
+      "description": "သုံးပွင့် အဝက် အကျိုးကျေးဇူးများ ပြည့်စုံ"
+    },
+    {
+      "id": 10,
+      "name": "မုံရွာ သုံးစုံ ဖုံခြင်း",
+      "category": "အဆာပြေမုန့်",
+      "price": 1500,
+      "image": "https://images.unsplash.com/photo-1585518419759-121fa64842b5?w=400",
+      "description": "မုံရွာ သုံးစုံ ဖုံခြင်း"
+    },
+    {
+      "id": 11,
+      "name": "သုံးလှံ ဖရုံ",
+      "category": "အအေး",
+      "price": 1800,
+      "image": "https://images.unsplash.com/photo-1590528871363-7f69e6d5c19b?w=400",
+      "description": "အအေးလည်း ကောင်း၊ အရသာလည်း ကောင်း"
+    },
+    {
+      "id": 12,
+      "name": "ပွင့်လင်း ဟင်း",
+      "category": "ဟင်း",
+      "price": 1800,
+      "image": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=400",
+      "description": "ပွင့်လင်း ဟင်း အရသာရှိ"
+    }
+  ],
+  "about": {
+    "title": "ကုန်စုံဆိုင်",
+    "description": "အကောင်းဆုံး အရည်အသွေးရှိတဲ့ ကုန်ပစ္စည်းများကို ပေးအပ်ပါတယ်။ သင့်အိမ်အရောက် လျင်မြန်စွာ ပို့ဆောင်ပေးပါတယ်။ ကျွန်ုပ်တို့သည် ဂ ကုန်စုံဆိုင်တွင် အကောင်းဆုံး မှာယူမှု အတွေ့အကြုံကို ပေးအပ်ရန် প្រতিশ្រុតិ ပြုပါသည်။",
+    "phone": "09123456789",
+    "email": "info@grocerystore.com",
+    "address": "လွိုင်ကော်, မန္တလေး",
+    "hours": "မနက် ၉း ည ၆း",
+    "established": "2023"
+  },
+  "categories": [
+    "ထမင်း",
+    "ဟင်း",
+    "အဆာပြေမုန့်",
+    "အအေး"
+  ],
+  "orders": []
+}
